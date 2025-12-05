@@ -1,0 +1,443 @@
+/* ------------------ Design Tokens ------------------ */
+:root {
+  --accent-color: #22c55e;
+}
+
+/* ------------------ Global Reset ------------------ */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+}
+
+/* ------------------ Global Body ------------------ */
+body {
+  background: #0f172a; /* dark background */
+  color: #e5e7eb;
+}
+
+/* ------------------ Top Bar ------------------ */
+.top-bar {
+  padding: 16px 24px;
+  background: #1e40af;
+  color: white;
+}
+
+.top-bar h1 {
+  margin-bottom: 4px;
+}
+
+/* ------------------ Layout & Panels (Builder Page) ------------------ */
+.layout {
+  display: flex;
+  gap: 16px;
+  padding: 16px;
+}
+
+.panel {
+  background: #020617;
+  border-radius: 16px;
+  padding: 16px;
+  border: 1px solid #1e293b;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+}
+
+.panel-form {
+  flex: 1;
+  max-width: 430px;
+  overflow-y: auto;
+  max-height: calc(100vh - 90px);
+}
+
+.panel-preview {
+  flex: 2;
+  max-height: calc(100vh - 90px);
+  overflow-y: auto;
+}
+
+/* ------------------ Form Styles ------------------ */
+form h3 {
+  margin-top: 16px;
+  margin-bottom: 8px;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+}
+
+label input,
+label textarea,
+textarea,
+select {
+  width: 100%;
+  padding: 6px 8px;
+  border-radius: 6px;
+  border: 1px solid #4b5563;
+  margin-top: 4px;
+  font-size: 0.9rem;
+  background: #020617;
+  color: #e5e7eb;
+}
+
+/* ------------------ Buttons ------------------ */
+.primary-btn {
+  margin-top: 16px;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 999px;
+  background: var(--accent-color);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.primary-btn:hover {
+  filter: brightness(0.9);
+}
+
+/* ------------------ Portfolio Preview Card ------------------ */
+.portfolio-card {
+  background: #0b1120;
+  border-radius: 12px;
+  padding: 20px;
+  border: 1px solid #1e293b;
+}
+
+.portfolio-header {
+  border-bottom: 1px solid #1f2937;
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.portfolio-header h1 {
+  font-size: 1.6rem;
+}
+
+.portfolio-header p {
+  color: #9ca3af;
+}
+
+.portfolio-card section {
+  margin-bottom: 12px;
+}
+
+.portfolio-card h3 {
+  font-size: 1rem;
+  margin-bottom: 4px;
+}
+
+.portfolio-card ul {
+  list-style: disc;
+  margin-left: 18px;
+}
+
+.portfolio-card a {
+  text-decoration: none;
+  color: #60a5fa;
+}
+
+.portfolio-card a:hover {
+  text-decoration: underline;
+}
+
+/* Preview profile photo */
+.preview-photo {
+  width: 80px;
+  height: 80px;
+  border-radius: 999px;
+  object-fit: cover;
+  margin-bottom: 8px;
+  border: 2px solid var(--accent-color);
+}
+
+/* ------------------ Theme Variants for Preview ------------------ */
+.portfolio-card.theme1 {
+  background: #f9fafb;
+  color: #111827;
+  border: 1px solid #e5e7eb;
+}
+
+.portfolio-card.theme1 h3 {
+  color: #111827;
+}
+
+.portfolio-card.theme2 {
+  background: #0b1120;
+  color: #e5e7eb;
+  border: 1px solid #1e293b;
+}
+
+.theme2 h3 {
+  color: #a5b4fc;
+}
+
+.portfolio-card.theme3 {
+  background: #ffffff;
+  color: #111827;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.15);
+}
+
+.portfolio-card.theme3 h3 {
+  color: #4f46e5;
+}
+
+/* ------------------ Device Preview Frame (optional) ------------------ */
+.preview-device-frame {
+  border: 1px solid #1f2933;
+  border-radius: 16px;
+  padding: 12px;
+  display: flex;
+  justify-content: center;
+}
+
+.preview-device-frame .portfolio-card {
+  width: 100%;
+  max-width: 900px;
+}
+
+.preview-desktop .portfolio-card {
+  width: 100%;
+}
+
+.preview-tablet .portfolio-card {
+  width: 768px;
+}
+
+.preview-mobile .portfolio-card {
+  width: 375px;
+}
+
+/* ------------------ Suggestions Box (optional) ------------------ */
+.suggestion-box {
+  margin-bottom: 12px;
+  padding: 10px;
+  border-radius: 8px;
+  background: #020617;
+  border: 1px solid #1e293b;
+  font-size: 0.85rem;
+}
+
+.suggestion-box h3 {
+  margin-bottom: 4px;
+}
+
+/* ------------------ Skill Bar Styles ------------------ */
+.skill-item {
+  margin-bottom: 6px;
+}
+
+.skill-name {
+  font-size: 0.85rem;
+  margin-bottom: 2px;
+}
+
+.skill-bar {
+  height: 6px;
+  border-radius: 999px;
+  background: #1f2937;
+  overflow: hidden;
+}
+
+.skill-bar-fill {
+  height: 100%;
+  background: var(--accent-color);
+}
+
+/* ------------------ Resume Page Layout (portfolio.html) ------------------ */
+.resume-wrapper {
+  max-width: 900px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+.resume-controls {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.resume-page {
+  background: white;
+  color: #111827;
+  padding: 24px 32px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.1);
+}
+
+.resume-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  border-bottom: 1px solid #e5e7eb;
+  padding-bottom: 12px;
+  margin-bottom: 16px;
+}
+
+.resume-header h1 {
+  font-size: 1.8rem;
+}
+
+.resume-header p {
+  font-size: 0.9rem;
+}
+
+.resume-header-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.resume-photo {
+  width: 70px;
+  height: 70px;
+  border-radius: 999px;
+  object-fit: cover;
+  border: 2px solid #1e293b;
+}
+
+.resume-contact p,
+.resume-contact a {
+  font-size: 0.9rem;
+}
+
+.resume-page h2 {
+  font-size: 1.1rem;
+  margin-top: 10px;
+  margin-bottom: 4px;
+}
+
+/* Resume sections */
+.resume-section {
+  margin-bottom: 12px;
+}
+
+.resume-two-column {
+  display: grid;
+  grid-template-columns: 1.1fr 1.4fr;
+  gap: 16px;
+  margin-top: 8px;
+}
+
+.resume-two-column .column ul {
+  margin-left: 18px;
+}
+
+/* Resume score */
+#resumeScoreBox {
+  font-size: 0.9rem;
+  text-align: right;
+  margin-bottom: 8px;
+  color: #4b5563;
+}
+
+/* ATS Suggestions */
+#atsSuggestions {
+  font-size: 0.85rem;
+  margin-bottom: 8px;
+}
+
+#atsSuggestions h3 {
+  margin-bottom: 4px;
+  font-size: 0.9rem;
+}
+
+/* ------------------ Print Styles (for PDF download) ------------------ */
+@media print {
+  body {
+    background: white;
+    color: #111827;
+  }
+
+  .top-bar,
+  .resume-controls {
+    display: none !important; /* hide button + header in PDF */
+  }
+
+  .resume-wrapper {
+    margin: 0;
+    padding: 0;
+  }
+
+  .resume-page {
+    box-shadow: none;
+    border-radius: 0;
+    margin: 0;
+    width: 100%;
+  }
+}
+
+/* ================== Resume Template Variants ================== */
+
+/* Template 1 – Classic (current default) */
+.resume-page.template-1 {
+  /* uses default styles */
+}
+
+/* Template 2 – Sidebar layout */
+.resume-page.template-2 {
+  display: grid;
+  grid-template-columns: 0.9fr 1.4fr;
+  gap: 16px;
+}
+
+.resume-page.template-2 .resume-header {
+  grid-column: 1 / 3;
+}
+
+.resume-page.template-2 #resumeSections {
+  display: contents; /* children participate directly in grid */
+}
+
+.resume-page.template-2 [data-section="summary"],
+.resume-page.template-2 [data-section="education"] {
+  grid-column: 1 / 2;
+}
+
+.resume-page.template-2 [data-section="skills-projects"] {
+  grid-column: 2 / 3;
+}
+
+/* Template 3 – Minimal borderless style */
+.resume-page.template-3 {
+  box-shadow: none;
+  border-radius: 0;
+  border: 1px solid #e5e7eb;
+}
+
+.resume-page.template-3 .resume-header {
+  border-bottom: none;
+  padding-bottom: 0;
+  margin-bottom: 8px;
+}
+
+.resume-page.template-3 h2 {
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 0.95rem;
+}
+
+/* ------------------ Responsive ------------------ */
+@media (max-width: 900px) {
+  .layout {
+    flex-direction: column;
+  }
+
+  .resume-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  /* Template 2: fallback to normal block on mobile */
+  .resume-page.template-2 {
+    display: block;
+  }
+}

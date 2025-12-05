@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>My Resume</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="resume-wrapper">
+    <div class="resume-controls">
+      <button type="button" id="downloadPdfBtn" class="primary-btn">
+        Download as PDF
+      </button>
+      <button type="button" id="downloadDocxBtn" class="primary-btn">
+        Download as Word
+      </button>
+      <button type="button" id="copyLinkBtn" class="primary-btn">
+        Copy Share Link
+      </button>
+    </div>
+
+    <section class="resume-page">
+      <div id="resumeScoreBox">
+        Resume Score: <span id="resumeScoreValue">0</span>/100
+      </div>
+
+      <div id="atsSuggestions">
+        <h3>ATS Suggestions</h3>
+        <ul id="atsSuggestionList">
+          <li>Your basic details are ready.</li>
+        </ul>
+      </div>
+
+      <header class="resume-header">
+        <div class="resume-header-left">
+          <img id="pPhoto" class="resume-photo" src="" alt="Profile Photo" />
+          <div>
+            <h1 id="pName">Your Name</h1>
+            <p id="pTargetRole">Role you are applying for</p>
+          </div>
+        </div>
+        <div class="resume-contact">
+          <p id="pEmail">you@example.com</p>
+          <p id="pPhone">+91...</p>
+          <p>
+            <a href="#" id="pLinkedin" target="_blank">LinkedIn</a> |
+            <a href="#" id="pGithub" target="_blank">GitHub</a>
+          </p>
+        </div>
+      </header>
+
+      <!-- Sections container (can be made draggable) -->
+      <section id="resumeSections">
+        <div class="resume-section" data-section="summary">
+          <h2>Summary</h2>
+          <p id="pSummary">
+            Motivated B.E CSD student with strong skills in UI/UX and web development...
+          </p>
+        </div>
+
+        <div class="resume-section" data-section="education">
+          <h2>Education</h2>
+          <p id="pEducation">Education details...</p>
+        </div>
+
+        <div class="resume-section resume-two-column" data-section="skills-projects">
+          <div class="column">
+            <h2>Skills</h2>
+            <ul id="pSkills"></ul>
+
+            <h2>Achievements</h2>
+            <ul id="pAchievements"></ul>
+
+            <h2>Certificates</h2>
+            <ul id="pCertificates"></ul>
+          </div>
+
+          <div class="column">
+            <h2>Projects</h2>
+            <ul id="pProjects"></ul>
+
+            <h2>Experience</h2>
+            <ul id="pExperience"></ul>
+          </div>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <!-- Optional: Sortable for drag-and-drop -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Sortable/1.15.0/Sortable.min.js"></script>
+  <!-- For direct PDF export -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.9.3/html2pdf.bundle.min.js"></script>
+  <script src="js/portfolio.js"></script>
+</body>
+</html>

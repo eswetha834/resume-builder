@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Student Portfolio Builder</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="top-bar">
+    <h1>Student Portfolio Builder</h1>
+    <p>Create your portfolio by filling this simple form.</p>
+  </header>
+
+  <main class="layout">
+    <!-- Left: Form -->
+    <section class="panel panel-form">
+      <h2>Portfolio Details</h2>
+      <form id="portfolioForm">
+        <h3>Personal Info</h3>
+        <label>
+          Full Name
+          <input type="text" id="fullName" placeholder="Swetha S" />
+        </label>
+
+        <h3>Profile Photo</h3>
+        <label>
+          Upload Photo
+          <input type="file" id="photoInput" accept="image/*" />
+        </label>
+
+        <label>
+          Tagline
+          <input
+            type="text"
+            id="tagline"
+            placeholder="Aspiring UI/UX Designer"
+          />
+        </label>
+
+        <label>
+          About Me
+          <textarea
+            id="about"
+            rows="3"
+            spellcheck="true"
+            placeholder="Short intro about you..."
+          ></textarea>
+        </label>
+
+        <h3>Professional Summary / Career Objective</h3>
+        <textarea
+          id="summary"
+          rows="3"
+          spellcheck="true"
+          placeholder="Motivated B.E CSD student with strong skills in UI/UX and web development..."
+        ></textarea>
+
+        <h3>Contact</h3>
+        <label>
+          Email
+          <input type="email" id="email" placeholder="you@example.com" />
+        </label>
+
+        <label>
+          Phone
+          <input type="text" id="phone" placeholder="+91..." />
+        </label>
+
+        <label>
+          LinkedIn URL
+          <input
+            type="url"
+            id="linkedin"
+            placeholder="https://linkedin.com/in/..."
+          />
+        </label>
+
+        <label>
+          GitHub URL
+          <input
+            type="url"
+            id="github"
+            placeholder="https://github.com/..."
+          />
+        </label>
+
+        <h3>Education</h3>
+        <label>
+          College & Degree
+          <input
+            type="text"
+            id="education"
+            placeholder="B.E CSD, BIT, 2022–2026"
+          />
+        </label>
+
+        <h3>Skills (comma separated)</h3>
+        <textarea
+          id="skills"
+          rows="2"
+          spellcheck="true"
+          placeholder="HTML, CSS, JavaScript, Figma"
+        ></textarea>
+
+        <h3>Projects (one per line)</h3>
+        <textarea
+          id="projects"
+          rows="3"
+          spellcheck="true"
+          placeholder="Student Portfolio Builder – HTML/CSS/JS&#10;Chatbot – React"
+        ></textarea>
+
+        <h3>Experience / Internships (one per line)</h3>
+        <textarea
+          id="experience"
+          rows="3"
+          spellcheck="true"
+          placeholder="UI/UX Intern – ABC Company (2 months)&#10;Freelance Web Designer – 3 landing pages for local businesses"
+        ></textarea>
+
+        <h3>Target Role</h3>
+        <input
+          type="text"
+          id="targetRole"
+          placeholder="UI/UX Designer | Frontend Developer"
+        />
+
+        <h3>Achievements / Certificates</h3>
+        <textarea
+          id="achievements"
+          rows="3"
+          spellcheck="true"
+          placeholder="State level football player&#10;Completed UI/UX course"
+        ></textarea>
+
+        <h3>Certificate Links (optional)</h3>
+        <textarea
+          id="certificateLinks"
+          rows="3"
+          spellcheck="true"
+          placeholder="Figma Certification – https://drive.google.com/...&#10;Google UX Design – https://..."
+        ></textarea>
+
+        <h3>Accent Color</h3>
+        <input type="color" id="accentColor" value="#22c55e" />
+
+        <h3>Resume Template</h3>
+        <select id="resumeTemplate">
+          <option value="template-1">Template 1 – Classic</option>
+          <option value="template-2">Template 2 – Side Bar</option>
+          <option value="template-3">Template 3 – Minimal</option>
+        </select>
+
+        <button type="button" id="generateBtn" class="primary-btn">
+          Generate Portfolio
+        </button>
+      </form>
+    </section>
+
+    <!-- Right: Live Preview -->
+    <section class="panel panel-preview">
+      <h2>Live Preview</h2>
+
+      <!-- Theme buttons -->
+      <div style="margin-bottom: 8px;">
+        <button type="button" class="primary-btn" id="theme1Btn">Theme 1</button>
+        <button type="button" class="primary-btn" id="theme2Btn">Theme 2</button>
+      </div>
+
+      <p style="font-size: 0.8rem; opacity: 0.7;" id="previewTemplateLabel">
+        Using Resume Template 1 (Classic)
+      </p>
+
+      <div class="portfolio-card">
+        <header class="portfolio-header">
+          <img id="previewPhoto" class="preview-photo" src="" alt="Profile Photo" />
+          <div>
+            <h1 id="previewName">Your Name</h1>
+            <p id="previewTagline">Your Tagline</p>
+          </div>
+        </header>
+
+        <section>
+          <h3>Summary</h3>
+          <p id="previewSummary">Your professional summary here...</p>
+        </section>
+
+        <section>
+          <h3>About</h3>
+          <p id="previewAbout">Write about yourself here...</p>
+        </section>
+
+        <section>
+          <h3>Education</h3>
+          <p id="previewEducation">Your education details...</p>
+        </section>
+
+        <section>
+          <h3>Skills</h3>
+          <ul id="previewSkills">
+            <li>Skill 1</li>
+            <li>Skill 2</li>
+          </ul>
+        </section>
+
+        <section>
+          <h3>Projects</h3>
+          <ul id="previewProjects">
+            <li>Project 1</li>
+            <li>Project 2</li>
+          </ul>
+        </section>
+
+        <section>
+          <h3>Experience</h3>
+          <ul id="previewExperience">
+            <li>Experience item 1</li>
+          </ul>
+        </section>
+
+        <section>
+          <h3>Achievements</h3>
+          <ul id="previewAchievements">
+            <li>Achievement 1</li>
+          </ul>
+        </section>
+
+        <section>
+          <h3>Contact</h3>
+          <p id="previewEmail">you@example.com</p>
+          <p id="previewPhone">+91...</p>
+          <p>
+            <a href="#" id="previewLinkedin" target="_blank">LinkedIn</a> |
+            <a href="#" id="previewGithub" target="_blank">GitHub</a>
+          </p>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
